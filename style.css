@@ -1,0 +1,42 @@
+body{
+    font-family: sans-serif;
+    background-color: #e5e5e5;
+}
+.app{
+    width: 300px;
+    height: 550px;
+    border : 6px solid #abcea1;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #fff;
+}
+
+#addNew {
+    display: flex;
+    background-color: rgba(171, 206, 161, 0.35);
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.fa-circle-plus{
+    background-color: #abcea1;
+    padding: 3px;
+    border-radius: 5px;
+}
+
+#tasks{
+    display: grid;
+    gap: 14px;
+}
+
+#tasks div{
+    padding: 5px;
+    border: 3px solid #abcea1;
+    border-radius: 6px;
+    background-color: rgba(171, 206, 161, 0.35);
+    display: grid;
+    gap: 4px;
+}
